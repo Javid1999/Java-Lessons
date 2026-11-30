@@ -1,11 +1,8 @@
-package LAB6.Delivery;
+package DesignPatternLab.Task2;
 
-public interface Delivery {
-
+public interface DeliveryStrategy {
     double calculatePrice(double orderAmount);
 
     String getDeliveryTime();
-
-    String getName();
 
 }
